@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Buy &bull; civicLy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-left">
+    <span class="brand" onclick="goHome()">&larr; civicLy</span>
+  </div>
+  <div class="topbar-right" id="topbarRight"></div>
+</header>
+
+<div class="container">
+  <h1 class="page-title">Marketplace</h1>
+
+  <div class="grid" id="listingsGrid"></div>
+</div>
+
+<script src="app.js"></script>
+<script>
+  loadMarketplace();
+</script>
+</body>
+</html>
